@@ -1,0 +1,8 @@
+# Eclipse: workspace interno e arquivos compilados
+.metadata/
+bin/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
