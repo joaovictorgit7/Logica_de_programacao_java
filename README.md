@@ -19,7 +19,3 @@ Cada assunto é um projeto Eclipse separado. Os exercícios ficam dentro da past
 1. Escolha o assunto na tabela acima e clique no link (ou abra a pasta do assunto na raiz do repositório).
 2. Abra a pasta `src`.
 3. Cada arquivo `.java` é um exercício. Clique no arquivo para ver o código.
-
-## Autor
-
-João Victor Lima Alves
