@@ -1,7 +1,7 @@
 # Lógica de Programação em Java
 
 Exercícios de lógica de programação resolvidos em Java, organizados por assunto.
-Feitos durante meus estudos, usando o Eclipse IDE e VS Code.
+Feitos durante meus estudos, usando o Eclipse IDE e Vs Code.
 
 ## Assuntos
 
